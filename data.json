@@ -1,247 +1,167 @@
 {
-"html":[
-  {
-    "id": 1,
-    "category": "html",
-    "question": "What does HTML stand for?",
-    "options": [
-      "Hyper Text Markup Language",
-      "High Text Markup Language",
-      "Hyper Tabular Markup Language",
-      "None of these"
-    ],
-    "answer": "Hyper Text Markup Language"
-  },
-  {
-    "id": 2,
-    "category": "html",
-    "question": "Who is making the Web standards?",
-    "options": [
-      "Mozilla",
-      "Microsoft",
-      "The World Wide Web Consortium",
-      "Google"
-    ],
-    "answer": "The World Wide Web Consortium"
-  },
-  {
-    "id": 3,
-    "category": "html",
-    "question": "Choose the correct HTML element for the largest heading:",
-    "options": [
-      "<heading>",
-      "<h6>",
-      "<h1>",
-      "<head>"
-    ],
-    "answer": "<h1>"
-  },
-  {
-    "id": 4,
-    "category": "html",
-    "question": "What is the correct HTML element for inserting a line break?",
-    "options": [
-      "<lb>",
-      "<break>",
-      "<br>",
-      "<hr>"
-    ],
-    "answer": "<br>"
-  },
-  {
-    "id": 5,
-    "category": "html",
-    "question": "Which HTML element defines the title of a document?",
-    "options": [
-      "<meta>",
-      "<title>",
-      "<head>",
-      "<header>"
-    ],
-    "answer": "<title>"
-  },
-  {
-    "id": 6,
-    "category": "html",
-    "question": "Which HTML attribute specifies an alternate text for an image, if the image cannot be displayed?",
-    "options": [
-      "alt",
-      "title",
-      "src",
-      "longdesc"
-    ],
-    "answer": "alt"
-  },
-  {
-    "id": 7,
-    "category": "html",
-    "question": "Which HTML element is used to specify a footer for a document or section?",
-    "options": [
-      "<bottom>",
-      "<footer>",
-      "<section>",
-      "<aside>"
-    ],
-    "answer": "<footer>"
-  },
-  {
-    "id": 8,
-    "category": "html",
-    "question": "What is the correct HTML for creating a hyperlink?",
-    "options": [
-      "<a url='https://example.com'>Example</a>",
-      "<a>https://example.com</a>",
-      "<a href='https://example.com'>Example</a>",
-      "<link>https://example.com</link>"
-    ],
-    "answer": "<a href='https://example.com'>Example</a>"
-  },
-  {
-    "id": 9,
-    "category": "html",
-    "question": "Which HTML element is used to display a scalar measurement within a range?",
-    "options": [
-      "<meter>",
-      "<gauge>",
-      "<measure>",
-      "<range>"
-    ],
-    "answer": "<meter>"
-  },
-  {
-    "id": 10,
-    "category": "html",
-    "question": "Which doctype is correct for HTML5?",
-    "options": [
-      "<!DOCTYPE HTML PUBLIC>",
-      "<!DOCTYPE HTML>",
-      "<!DOCTYPE html5>",
-      "<!DOCTYPE>"
-    ],
-    "answer": "<!DOCTYPE HTML>"
-  },
-  {
-    "id": 11,
-    "category": "html",
-    "question": "Which element is used for emphasizing text?",
-    "options": [
-      "<em>",
-      "<i>",
-      "<strong>",
-      "<b>"
-    ],
-    "answer": "<em>"
-  },
-  {
-    "id": 12,
-    "category": "html",
-    "question": "Which element is used to define important text?",
-    "options": [
-      "<strong>",
-      "<important>",
-      "<b>",
-      "<highlight>"
-    ],
-    "answer": "<strong>"
-  },
-  {
-    "id": 13,
-    "category": "html",
-    "question": "Which attribute is used to provide a unique identifier to an HTML element?",
-    "options": [
-      "class",
-      "id",
-      "name",
-      "type"
-    ],
-    "answer": "id"
-  },
-  {
-    "id": 14,
-    "category": "html",
-    "question": "How can you open a link in a new tab/browser window?",
-    "options": [
-      "target='_new'",
-      "target='_blank'",
-      "target='newtab'",
-      "rel='tab'"
-    ],
-    "answer": "target='_blank'"
-  },
-  {
-    "id": 15,
-    "category": "html",
-    "question": "Which input type is used to create a checkbox?",
-    "options": [
-      "text",
-      "checkbox",
-      "radio",
-      "button"
-    ],
-    "answer": "checkbox"
-  },
-  {
-    "id": 16,
-    "category": "html",
-    "question": "Which HTML element is used to group footer content in a table?",
-    "options": [
-      "<tfoot>",
-      "<tfootgroup>",
-      "<bottom>",
-      "<tablefooter>"
-    ],
-    "answer": "<tfoot>"
-  },
-  {
-    "id": 17,
-    "category": "html",
-    "question": "What is the correct way to comment in HTML?",
-    "options": [
-      "// This is a comment",
-      "/* This is a comment */",
-      "<!-- This is a comment -->",
-      "# This is a comment"
-    ],
-    "answer": "<!-- This is a comment -->"
-  },
-  {
-    "id": 18,
-    "category": "html",
-    "question": "Which HTML element defines navigation links?",
-    "options": [
-      "<nav>",
-      "<navigation>",
-      "<menu>",
-      "<links>"
-    ],
-    "answer": "<nav>"
-  },
-  {
-    "id": 19,
-    "category": "html",
-    "question": "Which HTML element is used to embed an image?",
-    "options": [
-      "<image>",
-      "<img>",
-      "<src>",
-      "<picture>"
-    ],
-    "answer": "<img>"
-  },
-  {
-    "id": 20,
-    "category": "html",
-    "question": "Which attribute is used to define inline styles?",
-    "options": [
-      "font",
-      "styles",
-      "style",
-      "class"
-    ],
-    "answer": "style"
-  }
-],
-"css":[
+  "html": [
+    {
+      "id": 1,
+      "category": "html",
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Text Markup Language",
+        "Hyper Tabular Markup Language",
+        "None of these"
+      ],
+      "answer": "Hyper Text Markup Language"
+    },
+    {
+      "id": 2,
+      "category": "html",
+      "question": "Who is making the Web standards?",
+      "options": [
+        "Mozilla",
+        "Microsoft",
+        "The World Wide Web Consortium",
+        "Google"
+      ],
+      "answer": "The World Wide Web Consortium"
+    },
+    {
+      "id": 3,
+      "category": "html",
+      "question": "Choose the correct HTML element for the largest heading:",
+      "options": ["<heading>", "<h6>", "<h1>", "<head>"],
+      "answer": "<h1>"
+    },
+    {
+      "id": 4,
+      "category": "html",
+      "question": "What is the correct HTML element for inserting a line break?",
+      "options": ["<lb>", "<break>", "<br>", "<hr>"],
+      "answer": "<br>"
+    },
+    {
+      "id": 5,
+      "category": "html",
+      "question": "Which HTML element defines the title of a document?",
+      "options": ["<meta>", "<title>", "<head>", "<header>"],
+      "answer": "<title>"
+    },
+    {
+      "id": 6,
+      "category": "html",
+      "question": "Which HTML attribute specifies an alternate text for an image?",
+      "options": ["alt", "title", "src", "longdesc"],
+      "answer": "alt"
+    },
+    {
+      "id": 7,
+      "category": "html",
+      "question": "Which HTML element is used to specify a footer?",
+      "options": ["<bottom>", "<footer>", "<section>", "<aside>"],
+      "answer": "<footer>"
+    },
+    {
+      "id": 8,
+      "category": "html",
+      "question": "What is the correct HTML for creating a hyperlink?",
+      "options": [
+        "<a url='https://example.com'>Example</a>",
+        "<a>https://example.com</a>",
+        "<a href='https://example.com'>Example</a>",
+        "<link>https://example.com</link>"
+      ],
+      "answer": "<a href='https://example.com'>Example</a>"
+    },
+    {
+      "id": 9,
+      "category": "html",
+      "question": "Which HTML element displays a scalar measurement within a range?",
+      "options": ["<meter>", "<gauge>", "<measure>", "<range>"],
+      "answer": "<meter>"
+    },
+    {
+      "id": 10,
+      "category": "html",
+      "question": "Which doctype is correct for HTML5?",
+      "options": ["<!DOCTYPE HTML PUBLIC>", "<!DOCTYPE HTML>", "<!DOCTYPE html5>", "<!DOCTYPE>"],
+      "answer": "<!DOCTYPE HTML>"
+    },
+    {
+      "id": 11,
+      "category": "html",
+      "question": "Which element is used for emphasizing text?",
+      "options": ["<em>", "<i>", "<strong>", "<b>"],
+      "answer": "<em>"
+    },
+    {
+      "id": 12,
+      "category": "html",
+      "question": "Which element is used to define important text?",
+      "options": ["<strong>", "<important>", "<b>", "<highlight>"],
+      "answer": "<strong>"
+    },
+    {
+      "id": 13,
+      "category": "html",
+      "question": "Which attribute provides a unique identifier to an HTML element?",
+      "options": ["class", "id", "name", "type"],
+      "answer": "id"
+    },
+    {
+      "id": 14,
+      "category": "html",
+      "question": "How can you open a link in a new tab?",
+      "options": ["target='_new'", "target='_blank'", "target='newtab'", "rel='tab'"],
+      "answer": "target='_blank'"
+    },
+    {
+      "id": 15,
+      "category": "html",
+      "question": "Which input type is used to create a checkbox?",
+      "options": ["text", "checkbox", "radio", "button"],
+      "answer": "checkbox"
+    },
+    {
+      "id": 16,
+      "category": "html",
+      "question": "Which HTML element groups footer content in a table?",
+      "options": ["<tfoot>", "<tfootgroup>", "<bottom>", "<tablefooter>"],
+      "answer": "<tfoot>"
+    },
+    {
+      "id": 17,
+      "category": "html",
+      "question": "What is the correct way to comment in HTML?",
+      "options": [
+        "// This is a comment",
+        "/* This is a comment */",
+        "<!-- This is a comment -->",
+        "# This is a comment"
+      ],
+      "answer": "<!-- This is a comment -->"
+    },
+    {
+      "id": 18,
+      "category": "html",
+      "question": "Which HTML element defines navigation links?",
+      "options": ["<nav>", "<navigation>", "<menu>", "<links>"],
+      "answer": "<nav>"
+    },
+    {
+      "id": 19,
+      "category": "html",
+      "question": "Which HTML element is used to embed an image?",
+      "options": ["<image>", "<img>", "<src>", "<picture>"],
+      "answer": "<img>"
+    },
+    {
+      "id": 20,
+      "category": "html",
+      "question": "Which attribute is used to define inline styles?",
+      "options": ["font", "styles", "style", "class"],
+      "answer": "style"
+    }
+  ],
+  "css": [
     {
       "id": 1,
       "category": "css",
@@ -258,232 +178,137 @@
       "id": 2,
       "category": "css",
       "question": "Which HTML tag is used to apply an internal CSS?",
-      "options": [
-        "<css>",
-        "<style>",
-        "<script>",
-        "<link>"
-      ],
+      "options": ["<css>", "<style>", "<script>", "<link>"],
       "answer": "<style>"
     },
     {
       "id": 3,
       "category": "css",
       "question": "Which attribute is used to define inline styles?",
-      "options": [
-        "font",
-        "styles",
-        "style",
-        "class"
-      ],
+      "options": ["font", "styles", "style", "class"],
       "answer": "style"
     },
     {
       "id": 4,
       "category": "css",
       "question": "Which property is used to change text color?",
-      "options": [
-        "font-color",
-        "color",
-        "text-color",
-        "fgcolor"
-      ],
+      "options": ["font-color", "color", "text-color", "fgcolor"],
       "answer": "color"
     },
     {
       "id": 5,
       "category": "css",
       "question": "Which CSS property controls text size?",
-      "options": [
-        "text-size",
-        "font-style",
-        "font-size",
-        "text-style"
-      ],
+      "options": ["text-size", "font-style", "font-size", "text-style"],
       "answer": "font-size"
     },
     {
       "id": 6,
       "category": "css",
       "question": "Which property is used to change background color?",
-      "options": [
-        "color",
-        "bgcolor",
-        "background-color",
-        "background"
-      ],
+      "options": ["color", "bgcolor", "background-color", "background"],
       "answer": "background-color"
     },
     {
       "id": 7,
       "category": "css",
       "question": "How do you select an element with id 'main'?",
-      "options": [
-        ".main",
-        "#main",
-        "main",
-        "*main"
-      ],
+      "options": [".main", "#main", "main", "*main"],
       "answer": "#main"
     },
     {
       "id": 8,
       "category": "css",
       "question": "How do you select elements with class 'box'?",
-      "options": [
-        "#box",
-        ".box",
-        "box",
-        "*box"
-      ],
+      "options": ["#box", ".box", "box", "*box"],
       "answer": ".box"
     },
     {
       "id": 9,
       "category": "css",
-      "question": "Which property is used to add space inside an element?",
-      "options": [
-        "margin",
-        "padding",
-        "border",
-        "spacing"
-      ],
+      "question": "Which property adds space inside an element?",
+      "options": ["margin", "padding", "border", "spacing"],
       "answer": "padding"
     },
     {
       "id": 10,
       "category": "css",
       "question": "Which property adds space outside an element?",
-      "options": [
-        "padding",
-        "margin",
-        "border",
-        "outline"
-      ],
+      "options": ["padding", "margin", "border", "outline"],
       "answer": "margin"
     },
     {
       "id": 11,
       "category": "css",
       "question": "Which CSS property is used to make text bold?",
-      "options": [
-        "font-style",
-        "font-weight",
-        "text-bold",
-        "bold"
-      ],
+      "options": ["font-style", "font-weight", "text-bold", "bold"],
       "answer": "font-weight"
     },
     {
       "id": 12,
       "category": "css",
       "question": "How do you make a list remove bullet points?",
-      "options": [
-        "list-style: none",
-        "list: none",
-        "bullet: none",
-        "style: none"
-      ],
+      "options": ["list-style: none", "list: none", "bullet: none", "style: none"],
       "answer": "list-style: none"
     },
     {
       "id": 13,
       "category": "css",
       "question": "Which property is used to align text center?",
-      "options": [
-        "align-text",
-        "text-align",
-        "center-text",
-        "font-align"
-      ],
+      "options": ["align-text", "text-align", "center-text", "font-align"],
       "answer": "text-align"
     },
     {
       "id": 14,
       "category": "css",
       "question": "Which display property hides an element but keeps space?",
-      "options": [
-        "display: none",
-        "visibility: hidden",
-        "opacity: 0",
-        "hidden"
-      ],
+      "options": ["display: none", "visibility: hidden", "opacity: 0", "hidden"],
       "answer": "visibility: hidden"
     },
     {
       "id": 15,
       "category": "css",
       "question": "Which property is used to make an element invisible?",
-      "options": [
-        "visibility",
-        "display",
-        "opacity",
-        "hidden"
-      ],
+      "options": ["visibility", "display", "opacity", "hidden"],
       "answer": "display"
     },
     {
       "id": 16,
       "category": "css",
       "question": "Which CSS unit is relative to the font size?",
-      "options": [
-        "px",
-        "cm",
-        "em",
-        "mm"
-      ],
+      "options": ["px", "cm", "em", "mm"],
       "answer": "em"
     },
     {
       "id": 17,
       "category": "css",
       "question": "Which position value places element relative to itself?",
-      "options": [
-        "absolute",
-        "fixed",
-        "relative",
-        "static"
-      ],
+      "options": ["absolute", "fixed", "relative", "static"],
       "answer": "relative"
     },
     {
       "id": 18,
       "category": "css",
       "question": "Which property is used to change font type?",
-      "options": [
-        "font-style",
-        "font-family",
-        "font-weight",
-        "text-style"
-      ],
+      "options": ["font-style", "font-family", "font-weight", "text-style"],
       "answer": "font-family"
     },
     {
       "id": 19,
       "category": "css",
       "question": "Which symbol is used for CSS comments?",
-      "options": [
-        "//",
-        "<!-- -->",
-        "/* */",
-        "#"
-      ],
+      "options": ["//", "<!-- -->", "/* */", "#"],
       "answer": "/* */"
     },
     {
       "id": 20,
       "category": "css",
       "question": "Which property is used to round element corners?",
-      "options": [
-        "corner-radius",
-        "border-round",
-        "border-radius",
-        "radius"
-      ],
+      "options": ["corner-radius", "border-round", "border-radius", "radius"],
       "answer": "border-radius"
     }
   ],
-"javascript":[
+  "javascript": [
     {
       "id": 1,
       "category": "javascript",
@@ -500,232 +325,137 @@
       "id": 2,
       "category": "javascript",
       "question": "Which keyword is used to declare a variable?",
-      "options": [
-        "var",
-        "int",
-        "string",
-        "declare"
-      ],
+      "options": ["var", "int", "string", "declare"],
       "answer": "var"
     },
     {
       "id": 3,
       "category": "javascript",
       "question": "Which symbol is used for single-line comments?",
-      "options": [
-        "<!-- -->",
-        "/* */",
-        "//",
-        "#"
-      ],
+      "options": ["<!-- -->", "/* */", "//", "#"],
       "answer": "//"
     },
     {
       "id": 4,
       "category": "javascript",
       "question": "Which data type is NOT supported by JavaScript?",
-      "options": [
-        "Number",
-        "String",
-        "Boolean",
-        "Character"
-      ],
+      "options": ["Number", "String", "Boolean", "Character"],
       "answer": "Character"
     },
     {
       "id": 5,
       "category": "javascript",
       "question": "Which function is used to print output in console?",
-      "options": [
-        "print()",
-        "log()",
-        "console.log()",
-        "echo()"
-      ],
+      "options": ["print()", "log()", "console.log()", "echo()"],
       "answer": "console.log()"
     },
     {
       "id": 6,
       "category": "javascript",
       "question": "Which keyword is used to define a constant?",
-      "options": [
-        "var",
-        "let",
-        "const",
-        "static"
-      ],
+      "options": ["var", "let", "const", "static"],
       "answer": "const"
     },
     {
       "id": 7,
       "category": "javascript",
       "question": "Which operator is used for strict equality?",
-      "options": [
-        "=",
-        "==",
-        "===",
-        "!="
-      ],
+      "options": ["=", "==", "===", "!="],
       "answer": "==="
     },
     {
       "id": 8,
       "category": "javascript",
       "question": "How do you write an IF statement?",
-      "options": [
-        "if i == 5",
-        "if (i == 5)",
-        "if i = 5 then",
-        "if i equals 5"
-      ],
+      "options": ["if i == 5", "if (i == 5)", "if i = 5 then", "if i equals 5"],
       "answer": "if (i == 5)"
     },
     {
       "id": 9,
       "category": "javascript",
       "question": "Which loop executes at least once?",
-      "options": [
-        "for",
-        "while",
-        "do...while",
-        "foreach"
-      ],
+      "options": ["for", "while", "do...while", "foreach"],
       "answer": "do...while"
     },
     {
       "id": 10,
       "category": "javascript",
       "question": "How do you define a function?",
-      "options": [
-        "function myFunc()",
-        "def myFunc()",
-        "create myFunc()",
-        "method myFunc()"
-      ],
+      "options": ["function myFunc()", "def myFunc()", "create myFunc()", "method myFunc()"],
       "answer": "function myFunc()"
     },
     {
       "id": 11,
       "category": "javascript",
       "question": "Which method converts JSON to object?",
-      "options": [
-        "JSON.stringify()",
-        "JSON.parse()",
-        "JSON.convert()",
-        "JSON.object()"
-      ],
+      "options": ["JSON.stringify()", "JSON.parse()", "JSON.convert()", "JSON.object()"],
       "answer": "JSON.parse()"
     },
     {
       "id": 12,
       "category": "javascript",
       "question": "Which keyword stops a loop?",
-      "options": [
-        "stop",
-        "exit",
-        "break",
-        "return"
-      ],
+      "options": ["stop", "exit", "break", "return"],
       "answer": "break"
     },
     {
       "id": 13,
       "category": "javascript",
       "question": "Which array method adds element at end?",
-      "options": [
-        "push()",
-        "pop()",
-        "shift()",
-        "unshift()"
-      ],
+      "options": ["push()", "pop()", "shift()", "unshift()"],
       "answer": "push()"
     },
     {
       "id": 14,
       "category": "javascript",
       "question": "Which value represents no value?",
-      "options": [
-        "0",
-        "null",
-        "false",
-        "NaN"
-      ],
+      "options": ["0", "null", "false", "NaN"],
       "answer": "null"
     },
     {
       "id": 15,
       "category": "javascript",
       "question": "Which keyword declares block-scoped variable?",
-      "options": [
-        "var",
-        "let",
-        "const",
-        "static"
-      ],
+      "options": ["var", "let", "const", "static"],
       "answer": "let"
     },
     {
       "id": 16,
       "category": "javascript",
       "question": "Which method removes last array element?",
-      "options": [
-        "shift()",
-        "pop()",
-        "remove()",
-        "delete()"
-      ],
+      "options": ["shift()", "pop()", "remove()", "delete()"],
       "answer": "pop()"
     },
     {
       "id": 17,
       "category": "javascript",
       "question": "Which event occurs when button is clicked?",
-      "options": [
-        "onhover",
-        "onchange",
-        "onclick",
-        "onload"
-      ],
+      "options": ["onhover", "onchange", "onclick", "onload"],
       "answer": "onclick"
     },
     {
       "id": 18,
       "category": "javascript",
       "question": "Which keyword refers to current object?",
-      "options": [
-        "this",
-        "self",
-        "current",
-        "object"
-      ],
+      "options": ["this", "self", "current", "object"],
       "answer": "this"
     },
     {
       "id": 19,
       "category": "javascript",
       "question": "Which method converts object to JSON string?",
-      "options": [
-        "JSON.parse()",
-        "JSON.stringify()",
-        "JSON.toString()",
-        "JSON.encode()"
-      ],
+      "options": ["JSON.parse()", "JSON.stringify()", "JSON.toString()", "JSON.encode()"],
       "answer": "JSON.stringify()"
     },
     {
       "id": 20,
       "category": "javascript",
       "question": "Which symbol is used for logical AND?",
-      "options": [
-        "&",
-        "&&",
-        "|",
-        "||"
-      ],
+      "options": ["&", "&&", "|", "||"],
       "answer": "&&"
     }
   ],
-"react":[
+  "react": [
     {
       "id": 1,
       "category": "react",
@@ -742,36 +472,21 @@
       "id": 2,
       "category": "react",
       "question": "Who developed React?",
-      "options": [
-        "Google",
-        "Microsoft",
-        "Facebook",
-        "Twitter"
-      ],
+      "options": ["Google", "Microsoft", "Facebook", "Twitter"],
       "answer": "Facebook"
     },
     {
       "id": 3,
       "category": "react",
       "question": "What is the main building block of React?",
-      "options": [
-        "Modules",
-        "Components",
-        "Packages",
-        "Functions"
-      ],
+      "options": ["Modules", "Components", "Packages", "Functions"],
       "answer": "Components"
     },
     {
       "id": 4,
       "category": "react",
       "question": "Which syntax is used in React?",
-      "options": [
-        "HTML",
-        "JSX",
-        "XML",
-        "TSX"
-      ],
+      "options": ["HTML", "JSX", "XML", "TSX"],
       "answer": "JSX"
     },
     {
@@ -790,36 +505,21 @@
       "id": 6,
       "category": "react",
       "question": "How do you pass data to a component?",
-      "options": [
-        "state",
-        "props",
-        "setState",
-        "render"
-      ],
+      "options": ["state", "props", "setState", "render"],
       "answer": "props"
     },
     {
       "id": 7,
       "category": "react",
       "question": "Which hook is used for state management?",
-      "options": [
-        "useEffect",
-        "useContext",
-        "useState",
-        "useRef"
-      ],
+      "options": ["useEffect", "useContext", "useState", "useRef"],
       "answer": "useState"
     },
     {
       "id": 8,
       "category": "react",
       "question": "Which hook is used for side effects?",
-      "options": [
-        "useState",
-        "useEffect",
-        "useReducer",
-        "useMemo"
-      ],
+      "options": ["useState", "useEffect", "useReducer", "useMemo"],
       "answer": "useEffect"
     },
     {
@@ -838,24 +538,14 @@
       "id": 10,
       "category": "react",
       "question": "Which keyword is used to render JSX?",
-      "options": [
-        "render()",
-        "return",
-        "display",
-        "show"
-      ],
+      "options": ["render()", "return", "display", "show"],
       "answer": "return"
     },
     {
       "id": 11,
       "category": "react",
       "question": "How do you handle events in React?",
-      "options": [
-        "onclick",
-        "onClick",
-        "on-click",
-        "click"
-      ],
+      "options": ["onclick", "onClick", "on-click", "click"],
       "answer": "onClick"
     },
     {
@@ -886,48 +576,28 @@
       "id": 14,
       "category": "react",
       "question": "Which hook accesses DOM elements?",
-      "options": [
-        "useState",
-        "useEffect",
-        "useRef",
-        "useMemo"
-      ],
+      "options": ["useState", "useEffect", "useRef", "useMemo"],
       "answer": "useRef"
     },
     {
       "id": 15,
       "category": "react",
       "question": "Which tool is used for routing in React?",
-      "options": [
-        "React Navigator",
-        "React Router",
-        "RouteJS",
-        "RouterDOM"
-      ],
+      "options": ["React Navigator", "React Router", "RouteJS", "RouterDOM"],
       "answer": "React Router"
     },
     {
       "id": 16,
       "category": "react",
       "question": "Which method is used to pass children components?",
-      "options": [
-        "props.child",
-        "props.children",
-        "this.children",
-        "children.props"
-      ],
+      "options": ["props.child", "props.children", "this.children", "children.props"],
       "answer": "props.children"
     },
     {
       "id": 17,
       "category": "react",
       "question": "Which hook is used for global state sharing?",
-      "options": [
-        "useState",
-        "useEffect",
-        "useContext",
-        "useRef"
-      ],
+      "options": ["useState", "useEffect", "useContext", "useRef"],
       "answer": "useContext"
     },
     {
@@ -946,28 +616,15 @@
       "id": 19,
       "category": "react",
       "question": "Which file is the entry point of React app?",
-      "options": [
-        "App.js",
-        "index.js",
-        "main.js",
-        "start.js"
-      ],
+      "options": ["App.js", "index.js", "main.js", "start.js"],
       "answer": "index.js"
     },
     {
       "id": 20,
       "category": "react",
       "question": "Which hook optimizes performance?",
-      "options": [
-        "useState",
-        "useEffect",
-        "useMemo",
-        "useRef"
-      ],
+      "options": ["useState", "useEffect", "useMemo", "useRef"],
       "answer": "useMemo"
     }
-
   ]
 }
-
-

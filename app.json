@@ -12,6 +12,15 @@
     },
     "plugins": [
       "expo-router"
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "15d1fde6-c1f9-4329-8764-e513038503ad"
+      }
+    },
+    "android": {
+      "package": "com.muthulakshmi.QuizApp"
+    }
   }
 }
